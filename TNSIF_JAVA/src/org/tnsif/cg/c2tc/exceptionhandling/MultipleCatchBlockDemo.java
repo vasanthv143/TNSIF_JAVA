@@ -1,0 +1,19 @@
+package org.tnsif.cg.c2tc.exceptionhandling;
+
+public class MultipleCatchBlockDemo {
+
+    public static void main(String[] args) {
+
+        int arr[] = new int[4];
+
+        try {
+            arr[9] = 50 / 0;
+        }
+        catch (java.lang.ArithmeticException e) {
+            System.out.println("ArithmeticException: " + e.getMessage());
+        }
+        catch (java.lang.ArrayIndexOutOfBoundsException e) {
+            System.out.println("ArrayIndexOutOfBoundsException: " + e.getMessage());
+        }
+    }
+}

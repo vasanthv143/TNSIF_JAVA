@@ -37,7 +37,7 @@ public class ThrowsDemo {
 		{
 			System.out.println(e);
 		}		
-		
+		8
 	}
 
 }
